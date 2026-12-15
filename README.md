@@ -1,7 +1,7 @@
 <!-- PROFILE README · 由 profile-readme/build.mjs 生成；修改 config.json 后运行 node build.mjs 重新生成 -->
 
 <p align="center">
-  <img src="./assets/banner.svg" alt="JIU_sliverz — neon profile banner" width="100%" />
+  <img src="./assets/banner.svg" alt="清白之年eye — neon profile banner" width="100%" />
 </p>
 
 <p>
@@ -14,7 +14,7 @@
 
 <p><code>&gt;_ whoami</code></p>
 
-<p>你好，我是 <strong>JIU_sliverz</strong>（<a href="https://github.com/jiubanshi">@jiubanshi</a>）。欢迎来到我的 GitHub 主页。</p>
+<p>你好，我是 <strong>清白之年eye</strong>（<a href="https://github.com/jiubanshi">@jiubanshi</a>）。欢迎来到我的 GitHub 主页。</p>
 
 <p>
   <picture>

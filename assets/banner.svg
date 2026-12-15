@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="banner-title banner-desc">
-  <title id="banner-title">JIU_sliverz — DEVELOPER banner</title>
-  <desc id="banner-desc">Neon-styled animated profile banner for JIU_sliverz (@jiubanshi).</desc>
+  <title id="banner-title">清白之年eye — DEVELOPER banner</title>
+  <desc id="banner-desc">Neon-styled animated profile banner for 清白之年eye (@jiubanshi).</desc>
   <defs>
     <clipPath id="frame"><rect width="1280" height="360" rx="28"/></clipPath>
 
@@ -38,7 +38,7 @@
       <rect width="1280" height="360" fill="url(#gridFade)"/>
     </mask>
 
-    <linearGradient id="nameGrad" gradientUnits="userSpaceOnUse" x1="72" y1="0" x2="630.4" y2="0">
+    <linearGradient id="nameGrad" gradientUnits="userSpaceOnUse" x1="72" y1="0" x2="613.4" y2="0">
       <stop offset="0" stop-color="#eaf0ff"/>
       <stop offset="0.34" stop-color="#22d3ee"/>
       <stop offset="0.68" stop-color="#8b5cf6"/>
@@ -168,8 +168,8 @@
     <text x="267" y="67.32" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SF Mono', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#6b78a8" letter-spacing="2">// PROFILE</text>
 
     <g font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-weight="800" letter-spacing="2">
-      <text class="ghx-glow" x="72" y="186" font-size="90" fill="url(#nameGrad)" filter="url(#nameBlur)">JIU_sliverz</text>
-      <text id="hero-name" x="72" y="186" font-size="90" fill="url(#nameGrad)">JIU_sliverz</text>
+      <text class="ghx-glow" x="72" y="186" font-size="90" fill="url(#nameGrad)" filter="url(#nameBlur)">清白之年eye</text>
+      <text id="hero-name" x="72" y="186" font-size="90" fill="url(#nameGrad)">清白之年eye</text>
     </g>
 
     <text id="hero-role-prefix" x="72" y="240" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SF Mono', Menlo, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#22d3ee" letter-spacing="2.6">&gt;</text>
@@ -193,7 +193,7 @@
     <polygon id="hero-hex" points="1050,96 1119.28,136 1119.28,216 1050,256 980.72,216 980.72,136" fill="url(#hexFill)" stroke="url(#hexStroke)" stroke-width="2.2" stroke-linejoin="round"/>
     <polygon points="1050,106 1110.62,141 1110.62,211 1050,246 989.38,211 989.38,141" fill="none" stroke="rgba(234, 240, 255, 0.1)" stroke-width="1" stroke-linejoin="round"/>
 
-    <text id="hero-initials" x="1050" y="196.88" text-anchor="middle" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="1" fill="url(#initGrad)" filter="url(#initGlow)">JS</text>
+    <text id="hero-initials" x="1050" y="195.08" text-anchor="middle" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="53" font-weight="800" letter-spacing="1" fill="url(#initGrad)" filter="url(#initGlow)">清白</text>
 
     <!-- 右上角窗口点 -->
     <circle cx="1188" cy="40" r="4.5" fill="#ff2bd6" opacity="0.9"/>
