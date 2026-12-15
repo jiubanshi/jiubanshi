@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="74" viewBox="0 0 880 74" role="img" aria-label="02 · LET&#39;S CONNECT">
+  <defs>
+    <linearGradient id="markGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e7490"/>
+      <stop offset="1" stop-color="#db2777"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" gradientUnits="userSpaceOnUse" x1="52" y1="0" x2="340.8" y2="0">
+      <stop offset="0" stop-color="#1f2328"/>
+      <stop offset="0.46" stop-color="#0e7490"/>
+      <stop offset="0.78" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#db2777"/>
+    </linearGradient>
+    <linearGradient id="ruleGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="392.8" y2="0">
+      <stop offset="0" stop-color="#0e7490" stop-opacity="0.95"/>
+      <stop offset="0.55" stop-color="#7c3aed" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="#db2777" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="37" width="3" height="18" rx="1.5" fill="url(#markGrad)"/>
+  <text x="14" y="51" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SF Mono', Menlo, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0e7490" letter-spacing="2">02</text>
+  <text x="52" y="52" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="2" fill="url(#titleGrad)">LET&#39;S CONNECT</text>
+  <text x="878" y="51" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SF Mono', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#6e7781" letter-spacing="1.5">// say hello</text>
+
+  <line x1="0" y1="65" x2="880" y2="65" stroke="rgba(14, 116, 144, 0.18)" stroke-width="1"/>
+  <line x1="0" y1="65" x2="392.8" y2="65" stroke="url(#ruleGrad)" stroke-width="1.5"/>
+  <circle cx="392.8" cy="65" r="2.2" fill="#db2777" opacity="0.9"/>
+</svg>

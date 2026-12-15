@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="92" viewBox="0 0 880 92" role="img" aria-label="// THANKS FOR STOPPING BY · STAY NEON">
+  <defs>
+    <linearGradient id="lineGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="880" y2="0">
+      <stop offset="0" stop-color="#0e7490" stop-opacity="0"/>
+      <stop offset="0.22" stop-color="#0e7490" stop-opacity="0.72"/>
+      <stop offset="0.5" stop-color="#7c3aed" stop-opacity="0.5"/>
+      <stop offset="0.78" stop-color="#db2777" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#db2777" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="diamondGrad" gradientUnits="userSpaceOnUse" x1="430" y1="24" x2="450" y2="24">
+      <stop offset="0" stop-color="#0e7490"/>
+      <stop offset="1" stop-color="#db2777"/>
+    </linearGradient>
+    <linearGradient id="textGrad" gradientUnits="userSpaceOnUse" x1="200" y1="0" x2="680" y2="0">
+      <stop offset="0" stop-color="#1f2328" stop-opacity="0.92"/>
+      <stop offset="0.3" stop-color="#0e7490"/>
+      <stop offset="0.65" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#db2777" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .ghx-run { animation: ghx-run 6.5s linear infinite; }
+    @keyframes ghx-run {
+      0% { transform: translateX(24px); opacity: 0; }
+      10% { opacity: 0.95; }
+      90% { opacity: 0.95; }
+      100% { transform: translateX(856px); opacity: 0; }
+    }
+    .ghx-core { animation: ghx-core 2.8s ease-in-out infinite; }
+    @keyframes ghx-core { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <line x1="0" y1="24" x2="880" y2="24" stroke="url(#lineGrad)" stroke-width="1.3"/>
+  <circle class="ghx-run" cx="0" cy="24" r="2.2" fill="#0891b2" opacity="0.9"/>
+
+  <rect x="434" y="18" width="12" height="12" rx="2" transform="rotate(45 440 24)" fill="#ffffff" stroke="url(#diamondGrad)" stroke-width="1.8"/>
+  <circle class="ghx-core" cx="440" cy="24" r="2" fill="#0e7490"/>
+
+  <text x="440" y="64" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SF Mono', Menlo, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" letter-spacing="3" fill="url(#textGrad)">// THANKS FOR STOPPING BY · STAY NEON</text>
+</svg>
